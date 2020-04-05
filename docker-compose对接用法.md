@@ -52,4 +52,4 @@ services:
       - ./Caddyfile:/etc/Caddyfile
       - /etc/localtime:/etc/localtime:ro
 ```
-参数自行调整 在docker-compose.yml文件目录下执行doccker-compose up -d
+参数自行调整 在docker-compose.yml文件目录下执行docker-compose up -d
